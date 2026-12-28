@@ -1,3 +1,6 @@
+# 1.9.2
+* 1.1 support.
+
 # 1.9.1
 * Added flowers, blood barrels, and fire extinguisher holders to the default alt mode black list.
 
